@@ -727,5 +727,46 @@ const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.tar
 [[document.querySelector('.abt'),'l'],[document.querySelector('.ed'),'r']].forEach(([el,d])=>{el.classList.add('rv',d);io2.observe(el)});
 }
 </script>
+<style>
+/* ---- responsive fixes ---- */
+html,body{overflow-x:hidden;max-width:100%}
+#about,#services,#experience,#work,.contact,.hero{overflow:hidden}
+section,header.hero{contain:paint}
+@media(max-width:700px){
+.aur{width:280px!important;height:280px!important;filter:blur(70px)}
+.rv.l,.rv.r{transform:translateY(40px)}
+nav .wrap{height:64px}
+.logo{font-size:16px}.logo b{width:34px;height:34px}
+.hero{min-height:auto;padding-top:100px}
+.hero .wrap{gap:44px}
+.pill{font-size:12.5px;margin-bottom:20px}
+.type{font-size:20px}
+.cta .btn{flex:1 1 auto;justify-content:center}
+.pw{margin:18px 4px 0}
+.badge{font-size:12px;padding:7px 11px}.badge i{width:22px;height:22px}
+.badge.b1{top:-18px;left:10px}.badge.b3{left:auto;right:10px;bottom:-18px}
+.panel{padding:18px}
+.run div{font-size:13px;padding:9px 10px;gap:8px}
+.strip .wrap>div{padding:20px 0}.strip b{font-size:26px}
+section{padding:72px 0}
+.head{margin-bottom:34px}.head p{font-size:16px}
+.ab{gap:36px}.ab p{font-size:16px}
+.ed pre{font-size:12px;min-height:300px;padding:16px}
+.pbar{flex-direction:column;align-items:flex-start}
+.filters button{min-height:40px;padding:0 14px;font-size:13px}
+.pgrid{gap:20px}
+.pj .pv{height:auto;min-height:250px;padding:58px 14px 20px}
+.pj .mk{font-size:11.5px}
+.pj .bd{padding:20px}.pj h3{font-size:20px}
+.sv>div{padding:24px}
+.tl{padding-left:28px}.job{padding:20px}.job::after{left:-27px}
+.sk{margin-top:40px}
+.contact h2{font-size:38px}
+.cg a,.cg .cp{padding:14px;gap:12px}.cp{flex-wrap:wrap}
+#top-btn{right:14px;bottom:14px;width:44px;height:44px}
+footer .wrap{justify-content:center;text-align:center}
+}
+@media(max-width:380px){.hero h1{font-size:40px}.hl a{width:42px;height:42px}.cta .btn{width:100%}.badge.b3{display:none}}
+</style>
 </body>
 </html>
