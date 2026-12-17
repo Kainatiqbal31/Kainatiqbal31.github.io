@@ -295,22 +295,16 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
       <div class="bar"><span id="barf"></span></div>
     </div></div>
   </div>
-  <div class="strip"><div class="wrap">
-    <div><b><span data-n="1">1</span>+ yr</b><span>Professional experience</span></div>
-    <div><b data-n="9">9</b><span>Projects built</span></div>
-    <div><b class="gt">BS CS</b><span>UET Lahore</span></div>
-    <div><b class="gt">Senior</b><span>Promoted at Soul Tech</span></div>
-  </div></div>
+  <div class="mq" aria-label="Technologies I use"><div class="mqt" id="mqt"></div></div>
 </header>
 
 <style>
-.mq{border-block:1px solid var(--gl);background:var(--bg2);overflow:hidden;padding:18px 0;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq{position:relative;z-index:1;margin-top:clamp(48px,7vw,80px);border-block:1px solid var(--gl);background:rgba(12,12,29,.6);backdrop-filter:blur(6px);overflow:hidden;padding:18px 0;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .mqt{display:flex;gap:16px;width:max-content;animation:mq 40s linear infinite}
 .mq:hover .mqt{animation-play-state:paused}
 .mqt span{white-space:nowrap;font-weight:700;font-size:15px;color:#d4d9e6;padding:8px 18px;border-radius:999px;border:1px solid var(--gl);background:rgba(255,255,255,.03)}
 @keyframes mq{to{transform:translateX(-50%)}}
 </style>
-<div class="mq" aria-label="Technologies I use"><div class="mqt" id="mqt"></div></div>
 
 <section id="about"><div class="wrap">
   <div class="head">
